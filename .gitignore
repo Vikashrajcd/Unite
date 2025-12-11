@@ -1,0 +1,43 @@
+# ============================
+# Global Node.js Ignore Rules
+# ============================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ============================
+# Editor / OS Files
+# ============================
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# ============================
+# Frontend (client)
+# ============================
+client/dist/
+dist
+dist-ssr
+*.local
+
+# ============================
+# Backend (server)
+# ============================
+# VERY IMPORTANT — prevents leaking MongoDB credentials
+server/.env
+
+# If backend builds later
+server/dist/
+
+# Ignore global env (if created accidentally)
+.env
